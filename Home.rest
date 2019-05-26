@@ -1,0 +1,43 @@
+==========================================
+Soapy SDR plugin for SideKiq
+==========================================
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/SoapySidekiq/images/soapy_sdr_side_kiq_logo.png
+
+The Soapy SideKiq project provides a plugin module to use the Epiq Solutions `SideKiq`_ device within the SoapySDR API and software that supports SoapySDR.
+
+.. _`SideKiq`: https://epiqsolutions.com/rf-transceiver/sidekiq/
+
+.. contents:: SoapySidekiq table of contents
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Dependencies
+^^^^^^^^^^^^^^^^^^^^^^^
+
+* Install SoapySDR: https://github.com/pothosware/SoapySDR/wiki
+* Install the sidekiq_api from Epiq Solutions
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Building Soapy Sidekiq
+^^^^^^^^^^^^^^^^^^^^^^^
+
+The CMake build system will locate SoapySDR development files on your system.
+The plugin module will be built and installed into the SoapySDR modules directories.
+
+::
+
+    git clone https://github.com/pothosware/SoapySidekiq.git
+    cd SoapySidekiq
+    mkdir build
+    cd build
+    cmake ..
+    make
+    sudo make install
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Probing Soapy Sidekiq
+^^^^^^^^^^^^^^^^^^^^^^^
+
+::
+
+  SoapySDRUtil --probe="driver=sidekiq"
